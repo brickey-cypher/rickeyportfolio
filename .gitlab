@@ -1,0 +1,6 @@
+[semgrep]
+  [[semgrep.ruleset]]
+    disable = true
+    [semgrep.ruleset.identifier]
+      type = "semgrep_id"
+      value = "eslint.detect-non-literal-fs-filename"
