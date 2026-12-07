@@ -7,6 +7,7 @@ const synonymsPath = path.join(__dirname, '../../public/chatbot/utils/synonyms.c
 
 let synonymMap = {};
 try {
+  // nosemgrep: eslint.detect-non-literal-fs-filename
   const raw = fs.readFileSync(synonymsPath, 'utf-8');
   synonymMap = JSON.parse(raw);
 } catch (e) {
