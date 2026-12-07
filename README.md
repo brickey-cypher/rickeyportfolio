@@ -1,5 +1,7 @@
 # Brianna Marie Rickey | Cybersecurity Portfolio
 
+**Live Site:** [rickeyportfolio.netlify.app](https://rickeyportfolio.netlify.app)
+
 Welcome to my personal cybersecurity portfolio, built to showcase my hands-on projects, skills, and continuous learning in the digital security space. This site was developed using [Astro](https://astro.build/), [React](https://reactjs.org/), and [Tailwind CSS](https://tailwindcss.com/), and deployed with [Netlify](https://www.netlify.com/).
 
 ---
@@ -7,6 +9,7 @@ Welcome to my personal cybersecurity portfolio, built to showcase my hands-on pr
 ## 🔍 Overview
 
 This is a responsive, lightweight portfolio site that includes:
+
 - A collection of cybersecurity-related projects
 - Custom components built with React
 - Modern styling using Tailwind CSS
@@ -30,7 +33,7 @@ This is a responsive, lightweight portfolio site that includes:
 
 ## 📂 Folder Structure
 
-```
+```text
 root/
 │
 ├── public/                         # Static assets (images, PDFs, etc.)
@@ -52,11 +55,12 @@ root/
 
 ## 🛠 Local Development
 
-### Prerequisites:
+### Prerequisites
+
 - [Node.js](https://nodejs.org/) v18+
 - [npm](https://www.npmjs.com/) or [pnpm](https://pnpm.io/)
 
-### Installation:
+### Installation
 
 ```bash
 # Clone the repository
@@ -78,7 +82,8 @@ Open [http://localhost:4321](http://localhost:4321) to view the site in your bro
 
 This project is deployed via [Netlify](https://www.netlify.com/).
 
-### To deploy:
+### To deploy
+
 - Push to your connected GitHub branch.
 - Netlify auto-builds and deploys.
 - Background assets are served from the `/public` directory.
@@ -107,4 +112,3 @@ Empowering others to find their place—and their power—in the digital world.
 
 This project is open-source for educational and personal portfolio use.
 Feel free to fork or adapt with proper credit.
-
