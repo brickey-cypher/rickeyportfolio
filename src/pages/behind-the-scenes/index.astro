@@ -141,6 +141,7 @@ import BackgroundSection from '../../components/BackgroundSection.astro';
   </td>
 </tr>
 
+<tr>
   <td class="border border-gray-700 px-4 py-2">9. Base Layout Structure</td>
   <td class="border border-gray-700 px-4 py-2">
     Created global layout wrapper, imported shared head metadata and slot content
@@ -358,6 +359,23 @@ import BackgroundSection from '../../components/BackgroundSection.astro';
       <tr>
         <td colspan="3" class="border border-rose-600 px-4 py-2 bg-rose-900 text-yellow-300">
           Some tools depend on exact URL formatting. When a CLI tool misbehaves, don’t just read the error—check the docs for input expectations.
+        </td>
+      </tr>
+            <tr>
+        <td class="border border-rose-600 px-4 py-2">Portfolio missing from Google Search</td>
+        <td class="border border-rose-600 px-4 py-2">
+          Live site was deployed on Netlify, but searching my name or URL returned zero results because Google had never crawled or indexed the domain.
+        </td>
+        <td class="border border-rose-600 px-4 py-2">
+          Verified domain ownership in <strong>Google Search Console</strong> via DNS/HTML tag, generated an XML sitemap (<code>@astrojs/sitemap</code>), and submitted URLs for manual indexing.
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3" class="border border-rose-600 px-4 py-2 bg-rose-900 text-yellow-300 italic text-center">What I Learned</td>
+      </tr>
+      <tr>
+        <td colspan="3" class="border border-rose-600 px-4 py-2 bg-rose-900 text-yellow-300">
+          Deploying a website makes it live, not discoverable—search engines need explicit ownership verification, clean sitemaps, and indexing requests to surface new domains.
         </td>
       </tr>
     </tbody>
