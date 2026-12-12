@@ -1,11 +1,18 @@
 ---
 import ThemeToggle from "./ThemeToggle";
 
+interface Props {
+  backgroundImage?: string;
+  opacity?: number;
+  textOutline?: boolean;
+  fadeIntensity?: 'subtle' | 'medium' | 'strong';
+}
+
 const {
   backgroundImage = '/backgrounds/bg-optimized.webp',
   opacity = 0.2,
   textOutline = true,
-  fadeIntensity = 'light'
+  fadeIntensity = 'subtle'
 } = Astro.props;
 
 const fadePresets = {
@@ -13,8 +20,10 @@ const fadePresets = {
   medium: { blur: 5, height: 12, opacity: 0.8 },
   strong: { blur: 8, height: 16, opacity: 0.9 }
 };
-const fade = fadePresets[fadeIntensity] || fadePresets.medium;
+
+const fade = fadePresets[fadeIntensity];
 ---
+
 
 <!-- Background wrapper with lazy-loaded image -->
 <div class="fixed inset-0 -z-10" id="bg-wrapper" data-bg={backgroundImage} aria-hidden="true">

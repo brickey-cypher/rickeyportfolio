@@ -35,7 +35,7 @@ const {
     })();
   </script>
 
-  <script src="/scripts/matrixLoader.js" defer></script>
+  <script type="module" src="/scripts/matrixLoader.js"></script>
 
   <link rel="canonical" href={Astro.url.href} />
 </head>
@@ -59,6 +59,6 @@ const {
     </footer>
 
     <!-- Chatbot Popup -->
-    <ChatbotPopup client:load />
+    <ChatbotPopup client:idle />
   </body>
 </html>
