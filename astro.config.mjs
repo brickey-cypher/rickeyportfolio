@@ -12,6 +12,7 @@ export default defineConfig({
   integrations: [tailwind(), react(), sitemap()],
   build: {
     format: 'file',
+    inlineStylesheets: 'always',
     // Make sure Vite targets modern JS
     vite: {
       build: {
