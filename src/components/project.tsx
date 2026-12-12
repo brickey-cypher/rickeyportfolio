@@ -17,7 +17,57 @@ export default function Projects({ projects }: ProjectsProps) {
 
       <h1 className="text-3xl font-bold text-center mb-6 text-gray-100">Projects</h1>
 
-      <div className="flex justify-end mb-4">
+      {/* Flagship Top-Tier Interactive Project: Cyber Range Lite */}
+      <div id="cyber-range-lite" className="mb-10 scroll-mt-12">
+        <FadeInSection>
+          <div className="bg-slate-900 border-2 border-emerald-500/60 rounded-2xl shadow-2xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+            <div className="absolute top-0 right-0 bg-emerald-500 text-slate-950 text-[10px] sm:text-xs font-bold px-3 py-1 rounded-bl-xl uppercase tracking-wider">
+              Flagship Interactive Build
+            </div>
+
+            <div className="mb-4">
+              <div className="flex flex-wrap items-center gap-2 mb-3">
+                <span className="px-2.5 py-1 bg-cyan-500/20 text-cyan-300 rounded-md text-xs font-mono border border-cyan-500/30">React</span>
+                <span className="px-2.5 py-1 bg-cyan-500/20 text-cyan-300 rounded-md text-xs font-mono border border-cyan-500/30">Vite</span>
+                <span className="px-2.5 py-1 bg-cyan-500/20 text-cyan-300 rounded-md text-xs font-mono border border-cyan-500/30">Tailwind CSS</span>
+                <span className="px-2.5 py-1 bg-rose-500/20 text-rose-300 rounded-md text-xs font-mono border border-rose-500/30">AppSec</span>
+              </div>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Cyber Range Lite</h2>
+              <p className="text-gray-300 text-sm sm:text-base leading-relaxed mb-4">
+                A browser-based security training range offering hands-on browser scenarios (phishing detection, login/SQL injection, and sandboxed XSS labs). Designed with secure iframe execution architecture and real-time payload feedback.
+              </p>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 pt-4 border-t border-slate-800">
+              <a
+                href="https://cyberrangelite.netlify.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs sm:text-sm rounded-lg shadow-md transition flex items-center gap-1.5"
+              >
+                Launch Live App ↗
+              </a>
+              <a
+                href="https://github.com/brickey-cypher/cyber-range-lite"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2.5 bg-slate-800 hover:bg-slate-700 text-gray-200 font-semibold text-xs sm:text-sm rounded-lg border border-slate-700 transition flex items-center gap-1.5"
+              >
+                Source Code 📂
+              </a>
+              <a
+                href="/behind-the-scenes#xss-sandboxing"
+                className="px-4 py-2.5 bg-purple-900/60 hover:bg-purple-800/80 text-purple-200 font-semibold text-xs sm:text-sm rounded-lg border border-purple-500/40 transition flex items-center gap-1.5 ml-auto"
+              >
+                Security Architecture / Debug Story →
+              </a>
+            </div>
+          </div>
+        </FadeInSection>
+      </div>
+
+      <div className="flex items-center justify-between my-8 border-t border-gray-700/60 pt-6">
+        <h2 className="text-xl font-semibold text-gray-200">Certification & Incident Reports</h2>
         <button
           aria-label={grid ? 'Switch to scroll view' : 'Switch to grid view'}
           className="bg-gray-800 text-white px-4 py-2 rounded hover:bg-gray-700 transition text-sm"
@@ -60,3 +110,4 @@ export default function Projects({ projects }: ProjectsProps) {
     </section>
   );
 }
+

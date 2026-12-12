@@ -409,6 +409,24 @@ import BackgroundSection from '../../components/BackgroundSection.astro';
                 Automated security scanners always generate noise alongside real findings—reading raw reports to verify false positives while fixing true vulnerabilities (like disabled TLS verification) is core DevSecOps discipline.
               </td>
             </tr>
+
+            <tr id="xss-sandboxing">
+              <td class="border border-rose-600 px-4 py-2">Sandboxing an Intentionally Vulnerable XSS Lab</td>
+              <td class="border border-rose-600 px-4 py-2">
+                Rendering untrusted user-supplied XSS payloads (e.g. <code>&lt;img src=x onerror=alert('XSS')&gt;</code>) directly via <code>dangerouslySetInnerHTML</code> in Cyber Range Lite exposed the host React DOM to session hijacking, token theft from <code>localStorage</code>, and DOM manipulation. Meanwhile, sanitizing input with <code>DOMPurify</code> stripped the malicious payload entirely, breaking the educational lesson.
+              </td>
+              <td class="border border-rose-600 px-4 py-2">
+                Isolated lesson execution inside an <code>&lt;iframe sandbox="allow-scripts allow-modals" srcdoc="..."&gt;</code>. Crucially, omitting <code>allow-same-origin</code> forces the iframe into an opaque unique <code>null</code> origin. Even though student script execution is permitted (<code>allow-scripts</code>), any attempt to access <code>window.parent</code> or read parent storage triggers an immediate browser-enforced <code>SecurityError</code> (Same-Origin Policy violation).
+              </td>
+            </tr>
+            <tr>
+              <td colspan="3" class="border border-rose-600 px-4 py-2 bg-rose-900 text-yellow-300 italic text-center">What I Learned</td>
+            </tr>
+            <tr>
+              <td colspan="3" class="border border-rose-600 px-4 py-2 bg-rose-900 text-yellow-300">
+                When building intentional vulnerability training grounds, sandboxing execution beats sanitization. By omitting <code>allow-same-origin</code> from iframe sandboxing attributes, you leverage fundamental browser-level isolation to run untrusted code safely without exposing host application storage or DOM context.
+              </td>
+            </tr>
           </tbody>
         </table>
       </section>
